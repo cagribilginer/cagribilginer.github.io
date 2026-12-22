@@ -30,7 +30,7 @@ export const sections: SectionDef[] = [
   {
     id: 'projects',
     label: 'Projects',
-    blurb: 'Shipped work, coursework, and what is next.',
+    blurb: 'Published apps, team projects and what I am building now.',
   },
   {
     id: 'contact',

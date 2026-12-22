@@ -7,7 +7,7 @@ export interface Project {
   title: string;
   /** Compact name drawn on the object in the playground; defaults to title. */
   short?: string;
-  /** Short flag rendered above the title, e.g. "Next up". */
+  /** Short flag rendered above the title, e.g. "In Progress". */
   status?: string;
   summary: string;
   technologies: string[];
@@ -18,18 +18,43 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    title: 'KUMap',
+    summary:
+      'A live campus map for Koç University with search, saved places and indoor routes between classrooms. Built in Flutter by a team of three and published on Koç Hub.',
+    technologies: ['Flutter', 'Campus Maps', 'Navigation', 'Koç Hub'],
+    links: [{ label: 'kumap.hub.ku.edu.tr', href: 'https://kumap.hub.ku.edu.tr' }],
+    image: '/assets/projects/project1.webp',
+  },
+  {
+    title: 'ACTIVE',
+    summary:
+      'An AR travel companion for exploring a city on foot, built by a team of four. I worked on the Flutter app and its native Swift/ARKit layer, which uses the Google Geospatial API to place real locations in the camera view and LiDAR depth to fade markers behind real buildings. An AI companion answers by voice or text and can suggest safer walking routes.',
+    technologies: ['Flutter', 'Swift', 'ARKit', 'LiDAR', 'Google Geospatial API', 'AI', 'Team Project'],
+    links: [],
+    image: '/assets/projects/project2.webp',
+  },
+  {
     title: 'PocketPet',
     status: 'In Progress',
     summary:
-      'A virtual pet game in Unity and C# where players raise, customize, and care for their own unique pet through real-time growth and interaction mechanics. Early in development.',
+      'A mobile pet simulation game, built in Unity and C#.',
     technologies: ['Unity', 'C#'],
     links: [],
   },
   {
+    title: 'EPL Predictor ’26',
+    short: 'EPL Predictor',
+    summary:
+      'Predicts Premier League results in two steps: expected goals first, then win, draw or loss. The XGBoost model was right about 52% of the time in evaluation. A React dashboard shows its 2025–26 predictions next to the real scores, up to May 2026. Built by a team of two.',
+    technologies: ['Python', 'XGBoost', 'React', 'Tailwind'],
+    links: [{ label: 'epl-predictor-2026.vercel.app', href: 'https://epl-predictor-2026.vercel.app' }],
+    image: '/assets/projects/project3.webp',
+  },
+  {
     title: 'RokueQuest',
     summary:
-      'Roguelike dungeon crawler in Java, built with a 6-person team — procedurally generated dungeons, turn-based combat across four character classes, an equipment/loot rarity system, and permadeath mechanics.',
-    technologies: ['Java', 'Roguelike', 'OOP', 'Swing', 'Team Project'],
+      'A real-time dungeon game where you design four halls, then race the clock to find the rune hidden in each one while archers, fighters and wizards get in the way. Built by a team of seven. I worked mostly on play mode, saving and loading, and the sound system.',
+    technologies: ['Java', 'JavaFX', 'JUnit', 'Team Project'],
     links: [
       {
         label: 'Code',
@@ -39,52 +64,19 @@ export const projects: Project[] = [
     image: '/assets/projects/project4.webp',
   },
   {
-    title: 'KUMap',
-    summary:
-      'Cross-platform Flutter app for navigating Koç University’s Sarıyer campus — interactive maps, building/landmark info, and wayfinding built for daily use by students, faculty, staff, and visitors alike. Published on Koç Hub.',
-    technologies: ['Flutter', 'Campus Maps', 'Navigation', 'Koç Hub'],
-    links: [{ label: 'kumap.hub.ku.edu.tr', href: 'https://kumap.hub.ku.edu.tr' }],
-    image: '/assets/projects/project1.webp',
-  },
-  {
-    title: 'ACTIVE',
-    summary:
-      'Adaptive Context-aware Travel Intelligent Virtual Explorer: a hybrid mobile navigation and AR app for solo urban exploration, built with a 4-person team. Moves beyond flat 2D maps by layering real-world locations with depth-aware AR and an AI travel companion. Built the cross-platform UI and state management in Flutter, then dropped into a native Swift/ARKit layer to get real LiDAR-based scene depth and occlusion, so AR markers correctly hide behind buildings instead of floating on top of everything. Integrated Google’s Geospatial API (GARSession) and Places API to anchor AR content to real-world coordinates and enrich it with location data. On top of that, a multimodal AI companion gives route safety insights, live place suggestions, and voice/text guidance.',
-    technologies: ['Flutter', 'Swift', 'ARKit', 'LiDAR', 'Google Geospatial API', 'AI', 'Team Project'],
-    links: [],
-    image: '/assets/projects/project2.webp',
-  },
-  {
-    title: 'EPL Predictor ’26',
-    short: 'EPL Predictor',
-    summary:
-      'Multi-stage ML pipeline for English Premier League outcomes: regress expected goals (xG) per match, then classify home–draw–away using those predictions. Built on archival and rolling-form data (2000–2025) plus live 2025–26 signals; ensemble models with XGBoost leading around 52% accuracy in evaluation. Insights exposed through a real-time React and Tailwind dashboard.',
-    technologies: ['Python', 'XGBoost', 'Ensembles', 'React', 'Tailwind', 'Sports Analytics'],
-    links: [{ label: 'epl-predictor-2026.vercel.app', href: 'https://epl-predictor-2026.vercel.app' }],
-    image: '/assets/projects/project3.webp',
-  },
-  {
-    title: 'PhotoCloud',
-    summary:
-      'Desktop Java social app inspired by Instagram: authentication, photo sharing, likes and comments, profiles, discovery, and a layered architecture behind a Swing UI.',
-    technologies: ['Java', 'Swing', 'OOP', 'Desktop UI'],
-    links: [{ label: 'Code', href: 'https://github.com/cagribilginer/PhotoCloud' }],
-    image: '/assets/projects/project5.webp',
-  },
-  {
     title: 'AidTrack',
     summary:
-      'Full-stack emergency aid distribution system for a database systems course — designed a PostgreSQL schema (8 tables, 1,260+ seed rows sourced from real FEMA disaster records), built a Flask REST API with analytical SQL views, and a React dashboard for coordinators to track active disasters, volunteer deployments, and supply inventory in real time.',
+      'An emergency aid tracking system for a database systems course. A PostgreSQL schema with 8 tables and over 1,260 rows based on real FEMA disaster records, a Flask REST API, and a React dashboard for following disasters, volunteers and supplies.',
     technologies: ['PostgreSQL', 'Flask', 'React', 'SQL', 'Full-Stack'],
     links: [{ label: 'aidtrack-system-b798.vercel.app', href: 'https://aidtrack-system-b798.vercel.app/dashboard' }],
     image: '/assets/projects/project6.webp',
   },
   {
-    title: 'TripPlanner',
-    status: 'Coming soon',
+    title: 'PhotoCloud',
     summary:
-      'A trip-planning tool born out of a real problem — coordinating cheap flights, stays, and things to do across Europe with a friend already abroad, where flight prices, timing, and routes all had to line up. Automates that combinatorial search instead of doing it by hand.',
-    technologies: ['AI', 'Travel'],
-    links: [],
+      'My first big project, from 2023. A desktop photo sharing app inspired by Instagram, with profiles, likes, comments and a discover page. The photo filters (blur, sharpen, edge detection, brightness, contrast and grayscale) work directly on the pixels in plain Java.',
+    technologies: ['Java', 'Swing', 'OOP', 'Desktop UI'],
+    links: [{ label: 'Code', href: 'https://github.com/cagribilginer/PhotoCloud' }],
+    image: '/assets/projects/project5.webp',
   },
 ];

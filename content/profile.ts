@@ -1,13 +1,13 @@
 export const hero = {
   eyebrow: 'Computer Engineering · Koç University',
-  tagline: 'Building across the stack.',
+  tagline: 'I build games, mobile apps and web projects.',
   /** Single readable sentence — sits on the boat deck, never on the water. */
   statement:
-    'Computer Engineering graduate in İstanbul building full-stack software and Unity/C# games, with production experience in banking, QA and embedded systems.',
+    'I have interned in game development, banking software and software testing, and I build my own projects in Unity, Flutter and React.',
   facts: [
-    { label: 'Based in', value: 'İstanbul, Kağıthane' },
+    { label: 'Based in', value: 'İstanbul' },
     { label: 'Graduate of', value: 'Computer Engineering, Koç University' },
-    { label: 'Open to', value: 'Full-Stack & Game Development Roles' },
+    { label: 'Open to', value: 'Software & Game Development Roles' },
   ],
 };
 
@@ -15,8 +15,8 @@ export const profile = {
   heading: 'Always learning. Always building.',
   photo: '/assets/aboutme.webp',
   paragraphs: [
-    'I graduated in Computer Engineering from Koç University in Sarıyer, İstanbul. I enjoy building across the stack — from Unity and C# game systems to full-stack web and mobile products. Java, Python and C are where I learned to think about architecture, clean object-oriented design and code that stays maintainable once it grows.',
-    'Along the way I have shipped real software: banking features in Java, C#, XAML and SQL at IBTECH, functional testing on a contact center platform at TEGSOFT, engineering work at Yapı Kredi Teknoloji, and STM32 firmware plus an in-vehicle dashboard for a Teknofest efficiency vehicle. I also build mobile products in Flutter and keep experimenting with machine learning on the side.',
+    'I graduated in Computer Engineering from Koç University in Sarıyer, İstanbul. I like building things people can play or use, from Unity games to mobile apps and web projects. Java, Python and C are where I learned to think about architecture, clean object-oriented design and code that stays maintainable once it grows.',
+    'During my internships I built features for a Unity game at Vertigo Games, a new React and Java screen at Yapı Kredi Teknoloji, and banking features in Java, C#, XAML and SQL at IBTECH, and I tested a contact center platform at TEGSOFT. As a student I also wrote STM32 firmware and an in-vehicle dashboard for a Teknofest efficiency vehicle.',
   ],
   awayIntro:
     'Away from the keyboard, most of my time goes to sport and the water.',

@@ -6,9 +6,9 @@ export const site = {
   name: 'Çağrı Bilginer',
   givenName: 'Çağrı',
   familyName: 'Bilginer',
-  title: 'Çağrı Bilginer — Software Engineering Portfolio',
+  title: 'Çağrı Bilginer – Computer Engineer',
   description:
-    'Software engineering portfolio of Çağrı Bilginer — Computer Engineering graduate of Koç University, spanning full-stack development, Unity/C# game development, and mobile apps. Explore it as a 2D physics playground, or as a plain list.',
+    'Çağrı Bilginer builds games, mobile apps and web projects. Explore his portfolio as a small underwater physics game, or as a plain list.',
   url: 'https://cagribilginer.github.io',
   email: 'cagribilginer.dev@gmail.com',
   resume: '/assets/Cagri_Bilginer_CV.pdf',
