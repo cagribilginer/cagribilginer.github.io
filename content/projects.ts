@@ -32,7 +32,7 @@ export const projects: Project[] = [
     summary:
       'An AR travel companion for exploring a city on foot, built by a team of four. I worked on the Flutter app and its native Swift/ARKit layer, which uses the Google Geospatial API to place real locations in the camera view and LiDAR depth to fade markers behind real buildings. An AI companion answers by voice or text and can suggest safer walking routes.',
     technologies: ['Flutter', 'Swift', 'ARKit', 'LiDAR', 'Google Geospatial API', 'AI', 'Team Project'],
-    links: [],
+    links: [{ label: 'Code', href: 'https://github.com/cagribilginer/active' }],
     image: '/assets/projects/project2.webp',
   },
   {
