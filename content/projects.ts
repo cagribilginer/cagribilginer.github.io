@@ -12,6 +12,8 @@ export interface Project {
   summary: string;
   technologies: string[];
   links: ProjectLink[];
+  /** Address of a version that runs right here; the picture becomes a play button. */
+  play?: string;
   /** Omitted for projects with no build to show yet. */
   image?: string;
 }
@@ -53,15 +55,17 @@ export const projects: Project[] = [
   {
     title: 'RokueQuest',
     summary:
-      'A real-time dungeon game where you design four halls, then race the clock to find the rune hidden in each one while archers, fighters and wizards get in the way. Built by a team of seven. I worked mostly on play mode, saving and loading, and the sound system.',
+      'A real-time dungeon game where you design four halls, then race the clock to find the rune hidden in each one while archers, fighters and wizards get in the way. Built by a team of seven. I worked mostly on play mode, saving and loading, and the sound system. The browser version is a new take on it, with powers to combine and a wizard at the end.',
     technologies: ['Java', 'JavaFX', 'JUnit', 'Team Project'],
     links: [
+      { label: 'Web code', href: 'https://github.com/cagribilginer/rokuequest-web' },
       {
-        label: 'Code',
+        label: 'Java code',
         href: 'https://github.com/cagribilginer/RokueQuest-A-Roguelike-Adventure-with-Java',
       },
     ],
-    image: '/assets/projects/project4.webp',
+    play: '/rokuequest/',
+    image: '/assets/projects/rokuequest.webp',
   },
   {
     title: 'AidTrack',

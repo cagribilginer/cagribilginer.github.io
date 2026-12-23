@@ -1011,6 +1011,31 @@ button {
   cursor: zoom-in;
 }
 
+/* A project that runs right here: the whole picture is the play button. */
+.card-play {
+  position: relative;
+  display: block;
+  border-radius: 12px;
+}
+
+.card-play .card-shot {
+  display: block;
+  object-fit: cover;
+}
+
+.card-play-badge {
+  position: absolute;
+  left: 50%;
+  bottom: 9%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  box-shadow: 0 6px 24px rgba(3, 14, 24, 0.66);
+}
+
+.card-play:hover .card-play-badge {
+  background: #6fe2d8;
+}
+
 .lightbox-layer {
   position: fixed;
   inset: 0;

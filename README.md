@@ -66,6 +66,7 @@ The playground is one of two equal views, not a gate in front of the content.
 ```
 content/             all copy — profile, experience, skills, projects, sections
 config/site.ts       identity, links, SEO strings
+public/rokuequest/   the browser game behind the RokueQuest card, copied in from its own project
 components/content/  the cards, shared by List view and the panels
 components/playground/
   palette.ts         colours + the measured contrast table

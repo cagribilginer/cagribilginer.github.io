@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RokueQuest</title>
+<meta name="description" content="RokueQuest: a dark pixel-art dungeon game. Find the rune by lantern light, dash, dodge and face the wizard. Plays in the browser.">
+<link rel="icon" href="icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Jacquard+24&family=Jersey+15&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link href="style.css" rel="stylesheet">
+</head>
+<body data-screen="menu">
+<main id="stage">
+  <canvas id="view" aria-label="Oyun alanı"></canvas>
+  <div id="hud"><div id="hearts" role="img"></div><div id="light" title="Kalan ışık"><i></i></div><div id="boss" role="img" hidden><b>Büyücü</b><i></i><i></i><i></i></div><div class="end"><button id="sound">Ses açık</button><button id="stop">Dur</button></div></div>
+  <div id="have"></div><div id="toast" role="status" hidden></div>
+  <div id="title" hidden></div>
+  <section id="panel" hidden></section>
+</main>
+<div id="pad"><div id="stick"><i></i></div><button id="use">Ara</button><button id="dash">Atıl</button></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

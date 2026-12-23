@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // A finished game, copied in by its own project:
+    "public/rokuequest/**",
   ]),
 ]);
 

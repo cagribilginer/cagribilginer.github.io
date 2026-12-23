@@ -19,7 +19,28 @@ export function ProjectCard({ project, headless }: { project: Project; headless?
 
   return (
     <article className="card card--project">
-      {project.image && (
+      {project.image && project.play && (
+        <a
+          className="card-play"
+          href={project.play}
+          target="_blank"
+          rel="noopener"
+          aria-label={`Play ${project.title} in your browser`}
+        >
+          <Image
+            src={project.image}
+            alt=""
+            width={1600}
+            height={1000}
+            className="card-shot"
+            sizes="(max-width: 720px) 92vw, 420px"
+          />
+          <span className="btn btn--solid card-play-badge" aria-hidden="true">
+            ▶ Play in browser
+          </span>
+        </a>
+      )}
+      {project.image && !project.play && (
         <>
           <button
             type="button"
